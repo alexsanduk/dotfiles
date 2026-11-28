@@ -18,6 +18,9 @@ autoload -Uz compinit && compinit
 export VISUAL=nvim
 export EDITOR="${VISUAL}"
 
+# keybindings: Ctrl-U deletes from cursor to start of line (like bash)
+bindkey '^U' backward-kill-line
+
 # aliases
 alias vim=nvim
 alias ll='ls -lh'
