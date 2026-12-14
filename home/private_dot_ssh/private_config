@@ -1,5 +1,7 @@
 Host rasp_nl
-  HostName 192.168.2.43
+  HostName raspi.cymric-salmon.ts.net
+  ServerAliveInterval 30
+  ServerAliveCountMax 4
   User alsa
 
 Host rasp_ch
