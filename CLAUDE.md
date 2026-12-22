@@ -43,8 +43,8 @@ If you add a third script that depends on packages, name it so it sorts after `i
 | `home/dot_fzf.zsh.tmpl` | fzf shell integration (we own this file; do **not** also run `fzf install`, it overwrites) |
 | `home/dot_config/ghostty/config` | Terminal: Gruvbox Dark Hard, JetBrainsMono Nerd Font |
 | `home/dot_config/starship.toml` | Prompt: minimal, AWS module disabled, Python module venv-aware |
-| `home/private_dot_gitconfig.tmpl` | Uses `onepasswordRead` for name/email/signing key |
-| `home/private_dot_ssh/private_config` | Routes `IdentityAgent` to 1Password SSH agent |
+| `home/private_dot_gitconfig.tmpl` | Name/email from chezmoi data (`promptStringOnce`); signs with `~/.ssh/id_ed25519.pub` |
+| `home/private_dot_ssh/private_config` | Uses `~/.ssh/id_ed25519` via the macOS agent + Keychain |
 
 ## Common pitfalls
 

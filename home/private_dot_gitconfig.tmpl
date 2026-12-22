@@ -1,7 +1,7 @@
 [user]
-  name = {{ onepasswordRead "op://Personal/PII/first name" }} {{ onepasswordRead "op://Personal/PII/last name" }}
-  email = {{ onepasswordRead "op://Personal/Github Main/username" }}
-  signingkey = {{ onepasswordRead "op://Personal/SSH Github sign/public key" }}
+  name = {{ .name }}
+  email = {{ .email }}
+  signingkey = ~/.ssh/id_ed25519.pub
 [alias]
   a = add
   ap = add -p
@@ -33,7 +33,5 @@
   defaultBranch = main
 [gpg]
   format = ssh
-[gpg "ssh"]
-  program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 [commit]
   gpgsign = true

@@ -10,7 +10,7 @@ Personal macOS dotfiles, managed with [chezmoi](https://github.com/twpayne/chezm
 - **Packages** — a [`~/.Brewfile`](home/dot_Brewfile) installed via `brew bundle`
 - **Auto-updates** — `brew autoupdate` (domt4 tap) runs on boot and every 24h
 - **macOS** — Dock arrangement via [dockutil](https://github.com/kcrawford/dockutil)
-- **Git** — config + global gitignore; signs commits with a 1Password SSH key
+- **Git** — config + global gitignore; signs commits with the local SSH key (`~/.ssh/id_ed25519`, passphrase in macOS Keychain)
 
 ## Install on a fresh Mac
 
@@ -47,7 +47,7 @@ home/
   dot_config/
     ghostty/config             → ~/.config/ghostty/config
     starship.toml              → ~/.config/starship.toml
-  private_dot_gitconfig.tmpl   → ~/.gitconfig (uses 1Password CLI)
+  private_dot_gitconfig.tmpl   → ~/.gitconfig (name/email from chezmoi data)
   private_dot_gitignore        → ~/.gitignore (global)
   private_dot_ssh/
     private_config             → ~/.ssh/config

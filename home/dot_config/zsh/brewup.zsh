@@ -48,9 +48,8 @@ brewup() {
 
   local pending
   if ! pending=$(chezmoi status 2>/dev/null); then
-    # private_dot_gitconfig.tmpl calls onepasswordRead, which is evaluated at render
-    # time, so a locked vault makes `chezmoi status` fail. Don't dump that at startup.
-    print -P '%F{242}skipped — chezmoi status failed (1Password locked?)%f'
+    # Don't dump template errors at startup.
+    print -P '%F{242}skipped — chezmoi status failed; run %f%F{cyan}chezmoi status%f%F{242} to see why%f'
   elif [[ -z $pending ]]; then
     print -P '%F{green}up to date%f'
   else

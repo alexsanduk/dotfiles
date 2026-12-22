@@ -38,6 +38,9 @@ ssh() {
   printf '\033]11;#1d2021\007'   # gruvbox dark hard
 }
 
+# load the ssh key into the macOS agent from Keychain (git signing needs it before any ssh runs)
+ssh-add --apple-load-keychain -q 2>/dev/null
+
 # fzf
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 

@@ -4,9 +4,7 @@ Host rasp_nl
   ServerAliveCountMax 4
   User alsa
 
-Host rasp_ch
-  HostName 192.168.1.43
-  User alsa
-
 Host *
-  IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519

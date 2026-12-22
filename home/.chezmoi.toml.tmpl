@@ -3,5 +3,10 @@
 {{- $brew = "/opt/homebrew" -}}
 {{- end -}}
 
+{{- $name := promptStringOnce . "name" "Full name (git user.name)" -}}
+{{- $email := promptStringOnce . "email" "Git email (git user.email)" }}
+
 [data]
   brew = {{ $brew | quote }}
+  name = {{ $name | quote }}
+  email = {{ $email | quote }}
